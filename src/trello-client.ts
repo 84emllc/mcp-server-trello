@@ -395,6 +395,7 @@ export class TrelloClient {
       const response = await this.axiosInstance.post('/lists', {
         name,
         idBoard: effectiveBoardId,
+        pos: 'bottom',
       });
       return response.data;
     });
